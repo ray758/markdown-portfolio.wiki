@@ -1,0 +1,1 @@
+Welcome to the markdown-portfolio wiki! Jesus spoke in Syrian Aramaic which is red letters but from left to right"can we extract only the red letter to make a new book and read in backwards,The take one the red runes from Cicada 3301 liber primus and extract them into a new book and read them backwards.
